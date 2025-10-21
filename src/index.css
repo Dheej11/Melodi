@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #f9fafb;
+}
+
+/* Dark mode styles */
+.dark {
+  background-color: #111827;
+}
+
+.dark body {
+  background-color: #111827;
+}
+
+.dark #root {
+  background-color: #111827;
+}
